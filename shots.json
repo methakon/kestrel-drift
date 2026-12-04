@@ -1,5 +1,6 @@
 [
-  { "name": "1-start.jpg", "query": "?shot=start&seed=1" },
-  { "name": "2-play.jpg", "query": "?shot=play&seed=1" },
-  { "name": "3-end.jpg", "query": "?shot=end&seed=1" }
+  { "name": "1-title.jpg", "query": "?shot=start&seed=7", "shows": "the title over a live sector" },
+  { "name": "2-survey.jpg", "query": "?shot=scan&seed=7", "shows": "a survey sweep mid-flight, the board filling up" },
+  { "name": "3-salvage.jpg", "query": "?shot=land&seed=7", "shows": "landed on a body, samples just lifted" },
+  { "name": "4-lost.jpg", "query": "?shot=over&seed=7", "shows": "the hull lost to a bad approach" }
 ]
